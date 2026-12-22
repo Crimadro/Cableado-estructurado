@@ -1,6 +1,6 @@
 # Cableado-estructurado
 
-Esta es un red paqueña creada para un Call Center
+Esta es una red paqueña creada para un Call Center
 
 -Diseño y dimensionamiento de proyectos a la medida del cliente. 
 -Generar documentación de las obras realizadas, planos de proyectos, identificar equipos críticos, planes de crecimiento, planes de mantenimiento, etc.
